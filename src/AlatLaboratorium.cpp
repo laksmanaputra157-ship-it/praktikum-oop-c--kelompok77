@@ -4,7 +4,8 @@
 
 using namespace std;
 
-AlatLaboratorium::AlatLaboratorium(string nama, string kategori, int jumlah) {
+AlatLaboratorium::AlatLaboratorium(const std::string& nama, const std::string& kategori, int jumlah)
+ {
     this->nama = nama;
     this->kategori = kategori;
     this->jumlah = (jumlah >= 0) ? jumlah : 0;
